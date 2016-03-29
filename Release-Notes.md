@@ -3,7 +3,7 @@ These are modifications since the previous release that require changes in your 
 
 ### 1.0.0 ###
 *  Enable cURL in php. This can be achieved by using the command `sudo apt-get install php5-curl` or by uncommenting the line `extension=php_curl.dll` in php.ini.
-* **Function and class renaming:** The `/matched-name` and `/translated-name` endpoints have been renamed to `/name-similarity` and `/name-translation` in the Rosette API, so the PHP binding reflects those changes by renaming those functions to `nameSimilarity` and `nameTranslation` and renaming their corresponding Parameters classes. Functions `matchedName` and `translatedName` no longer exist.
+* **Functions and classes removed:** The `/matched-name` and `/translated-name` endpoints have been renamed to `/name-similarity` and `/name-translation` in the Rosette API, so the PHP binding reflects those changes by adding the new functions `nameSimilarity` and `nameTranslation` and new corresponding Parameters classes. Functions `matchedName` and `translatedName` and their corresponding Parameters classes are no longer supported.
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
