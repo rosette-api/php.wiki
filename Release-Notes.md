@@ -1,7 +1,7 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 
-### 1.0.0 ###
+### 1.0.3 ###
 * Response data is returned as an associative array.  The headers are included in the array, key name 'headers'.
 
 ### 1.0.0 ###
