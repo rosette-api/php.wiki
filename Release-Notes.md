@@ -1,7 +1,10 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 
-### 1.0.4 (Develop) ###
+### 1.1.1 (Develop) ###
+
+### 1.1.0 ###
+* No impact on user operations
 
 ### 1.0.3 ###
 * Response data is returned as an associative array.  The headers are included in the array, key name 'headers'.
@@ -14,7 +17,9 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
 
-### 1.0.4 (Develop) ###
+### 1.1.1 (Develop) ###
+
+### 1.1.0 ###
 * Retooled unit testing to use phpSpec
 * Internal code changes per unit test and functional test discoveries
 * Fixed some possible conflicts with PHP 7.  Tests pass with PHP 7.
