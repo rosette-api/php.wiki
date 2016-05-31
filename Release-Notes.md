@@ -1,7 +1,8 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
+### 1.1.3 (Develop) ###
 
-### 1.1.2 (Develop) ###
+### 1.1.2 ###
 * Added api.setOption, api.getOption and api.clearOptions methods to allow users to specify options as needed
 * Removed RelationshipParameters. Use DocumentParameters instead and provide an option for `accuracyMode: PRECISION|RECALL`.  Relationships defaults to `PRECISION` if no option is specified.
 
@@ -18,8 +19,9 @@ These are modifications since the previous release that require changes in your 
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
+### 1.1.3 (Develop) ###
 
-### 1.1.2 (Develop) ###
+### 1.1.2 ###
 * Updated unit tests per Options and removal of Relationships
 * Updated relationships example
 * Cleanup of RosetteParamsSetBase
