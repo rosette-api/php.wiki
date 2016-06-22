@@ -23,6 +23,7 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
 ### 1.1.3 (Develop) ###
+* Changed DocumentProperties.fileName from public to private and added a getter for it to prevent it from being included in the serialization of class parameters
 
 ### 1.1.2 ###
 * Updated unit tests per Options and removal of Relationships
