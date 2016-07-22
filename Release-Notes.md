@@ -1,6 +1,8 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
-### 1.1.3 (Develop) ###
+### 1.2.1 (Develop) ###
+
+### 1.2.0 ###
 * Binding reflects unification of `/entities` and `/entities/linked` endpoints; `/entities` returns a new response model which includes QIDs by default
 * resolve_entities parameter is not available anymore (entities function returns QIDs by default)
 * linkEntities option is available to turn off QIDs through `$api->setOption("linkEntities", FALSE);` 
@@ -22,7 +24,9 @@ These are modifications since the previous release that require changes in your 
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
-### 1.1.3 (Develop) ###
+### 1.2.1 (Develop) ###
+
+### 1.2.0 ###
 * Changed DocumentProperties.fileName from public to private and added a getter for it to prevent it from being included in the serialization of class parameters
 
 ### 1.1.2 ###
