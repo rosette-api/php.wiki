@@ -1,6 +1,7 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 ### 1.2.1 (Develop) ###
+* text-embedding endpoint added
 
 ### 1.2.0 ###
 * Binding reflects unification of `/entities` and `/entities/linked` endpoints; `/entities` returns a new response model which includes QIDs by default
@@ -25,6 +26,8 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
 ### 1.2.1 (Develop) ###
+* Relocated the http connection to be at the Api level in order to reuse the connection
+* Adjusted the max connections per the Concurrency return from Rosette API
 
 ### 1.2.0 ###
 * Changed DocumentProperties.fileName from public to private and added a getter for it to prevent it from being included in the serialization of class parameters
