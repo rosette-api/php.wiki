@@ -1,6 +1,7 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
-### 1.3.1 (Develop) ###
+### 1.4.1 (Develop) ###
+### 1.4.0 ###
 * removed get/setTimeout - never used internally
 * syntaxDependencies endpoint added
 
@@ -29,7 +30,8 @@ These are modifications since the previous release that require changes in your 
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
-### 1.3.1 (Develop) ###
+### 1.4.1 (Develop) ###
+### 1.4.0 ###
 * removed retries on 429 error code.  All errors will throw an exception.
 ### 1.3.0 ###
 * Relocated the http connection to be at the Api level in order to reuse the connection
