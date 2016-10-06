@@ -33,6 +33,7 @@ These changes should not require modifications to your bindings calls, but repre
 ### 1.4.1 (Develop) ###
 ### 1.4.0 ###
 * removed retries on 429 error code.  All errors will throw an exception.
+
 ### 1.3.0 ###
 * Relocated the http connection to be at the Api level in order to reuse the connection
 * Adjusted the max connections per the Concurrency return from Rosette API
