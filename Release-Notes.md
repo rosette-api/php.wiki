@@ -1,6 +1,11 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 ### 1.4.1 (Develop) ###
+* Added api.setUrlParam(param, value) to provide a means for setting url query parameters. Example:
+  ```api.setUrlParam('output', 'rosette');```
+* getUrlParam and clearUrlParams are provided as well.  A single url parameter may be removed by passing Null into setUrlParam.
+* entities/linked completely removed
+
 ### 1.4.0 ###
 * removed get/setTimeout - never used internally
 * syntaxDependencies endpoint added
