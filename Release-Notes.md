@@ -5,6 +5,7 @@ These are modifications since the previous release that require changes in your 
   ```api.setUrlParam('output', 'rosette');```
 * getUrlParam and clearUrlParams are provided as well.  A single url parameter may be removed by passing Null into setUrlParam.
 * entities/linked completely removed
+* changed setCustomerHeaders(array) to setCustomHeader(key, value) to align with setUrlParam and setOption
 
 ### 1.4.0 ###
 * removed get/setTimeout - never used internally
@@ -36,6 +37,8 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
 ### 1.4.1 (Develop) ###
+* Refactored RosetteRequest to use rmccue/requests instead of curl
+
 ### 1.4.0 ###
 * removed retries on 429 error code.  All errors will throw an exception.
 
