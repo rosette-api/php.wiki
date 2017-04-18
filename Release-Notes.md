@@ -1,6 +1,9 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 ### 1.5.1 (Develop) ###
+* Added transliteration endpoint
+* Added nameDeduplication endpoint
+* Added examples for each
 
 ### 1.5.0 ###
 * Added api.setUrlParam(param, value) to provide a means for setting url query parameters. Example:
@@ -39,6 +42,8 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
 ### 1.5.1 (Develop) ###
+* Added unit tests for new endpoints and parameter classes
+* Updated README
 
 ### 1.5.0 ###
 * Refactored RosetteRequest to use rmccue/requests instead of curl
