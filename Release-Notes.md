@@ -1,5 +1,5 @@
 ## Critical Changes ##
-These are modifications since the previous release that require changes in your calls to the binding.
+These are modifications since the previous release that may require changes in your calls to the binding.
 ### 1.7.1 (Develop) ###
 * New topics endpoint
 * New topics example
