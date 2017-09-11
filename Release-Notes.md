@@ -1,6 +1,8 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 ### 1.7.1 (Develop) ###
+* New topics endpoint
+* New topics example
 
 ### 1.7.0 ###
 * Added transliteration endpoint
@@ -44,6 +46,8 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
 ### 1.7.1 (Develop) ###
+* Added topics endpoint to Api
+* Created unit test for topics
 
 ### 1.7.0  ###
 * Added unit tests for new endpoints and parameter classes
