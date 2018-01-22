@@ -1,6 +1,8 @@
 ## Critical Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
-### 1.8.1 (Develop) ###
+### 1.9.0 ###
+* Multilingual language identification example
+* User Agent includes runtime version
 
 ### 1.8.0 ###
 * New topics endpoint
