@@ -1,4 +1,4 @@
-## Critical Changes ##
+## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
 ### 1.9.0 ###
 * Multilingual language identification example
