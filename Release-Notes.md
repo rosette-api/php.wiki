@@ -1,6 +1,9 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.14.4
+* Support unfielded addresses and update address example for /address-similarity
+
 ### 1.14.3
 * New Address Similarity endpoint `/address-similarity`
 * New Address Similarity example
