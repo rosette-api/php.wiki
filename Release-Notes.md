@@ -1,6 +1,12 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.26.0 (12 July 2023)
+* Upgrade dependencies
+* CI overhaul
+* Code smells
+* Remove phpdoc artifacts from main source tree
+
 ### 1.14.4
 * Support unfielded addresses and update address example for /address-similarity
 
