@@ -1,6 +1,12 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.29.0 (17 April 2024)
+* Add support and example for `/record-similarity`
+* Add support and example for `/events`
+* Update `/entities` example to include Fast Coref Server option.
+* Update links in README.
+
 ### 1.26.0 (12 July 2023)
 * Upgrade dependencies
 * CI overhaul
