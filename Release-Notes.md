@@ -1,6 +1,11 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.30.0 (10 July 2024)
+* recordSimilarity allows calls with `RecordSimilarityParameters` with empty fields and properties
+* Request timeout can be set on the Api objects. Default request timeout changed to 30 seconds
+* Updated `/record-similarity` example
+
 ### 1.29.0 (17 April 2024)
 * Add support and example for `/record-similarity`
 * Add support and example for `/events`
