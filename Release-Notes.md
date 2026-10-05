@@ -1,7 +1,7 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
-### 1.39.0 (05 October 2026)
+### 1.39.1 (05 October 2026)
 * Added support for record similarity comparison method
 
 ### 1.31.0 (20 November 2024)
